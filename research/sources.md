@@ -1,296 +1,194 @@
-# Source Notes
-
-> Research portfolio: This file records sources used to investigate difficulty sorting mixed objects or materials. The sources provide background research and technical information. They do not prove that the same problem exists in a specific classroom or workshop.
-
-[Research log](research-log.md) | [Problem exploration](problem-exploration.md) | [Existing approaches](existing-approaches.md) | [Recommendation](problem-recommendation.md)
+# Research Sources
 
 ## Source Index
 
-- [S1 — Drivers' Parking Search Behavior](#s1)
-- [S2 — Parking Cruising and Its Impacts](#s2)
-- [S3 — A Survey of Parking Guidance Systems](#s3)
-- [S4 — 2021 AAHA Nutrition and Weight Management Guidelines](#s4)
-- [S5 — Automatic Pet Feeder Research](#s5)
-- [S6 — Automated Sorting Systems](#s6)
-- [S7 — Artificial Intelligence in Waste Management](#s7)
-- [S8 — Robotic Sorting and Artificial Intelligence](#s8)
-- [S9 — Lean Thinking and Methods: 5S](#s9)
-- [S10 — Automated Sorting Technologies in Waste Management](#s10)
+- [S1 — An Assessment of the U.S. Recycling System](#s1)
+- [S2 — Recovering Value from Single Stream Material Recovery Facilities](#s2)
+- [S3 — A Method for Assessing the Performance of Sorting Unit Operations](#s3)
+- [S4 — Recent Developments in Technology for Sorting Plastic for Recycling](#s4)
+- [S5 — Central Sorting and Recovery of MSW Recyclable Materials](#s5)
+- [S6 — Assessing the Sorting Efficiency of Plastic Packaging Waste](#s6)
+- [S7 — Material Recovery Facilities in the United States](#s7)
 
-## Evidence Boundaries
-
-These sources cover three possible capstone problems: parking, pet feeding, and material sorting. They are not ten independent studies, and some are reviews of other research.
-
-The sorting sources mainly discuss industrial waste management and material recovery facilities. They do not establish that a sorting problem exists in our classroom or workshop. Local evidence is still needed.
-
-Access dates below are listed as December 8, 2026. Verify that this is when each source was actually accessed and correct the dates if necessary.
+---
 
 <a id="s1"></a>
-## S1 — Drivers' Parking Search Behavior and the Effects of Parking Information
 
-- Author/organization: Behrang Assemi, Douglas Baker, and Alexander Paz.
-- Publication date: 2020.
-- URL: [Open research article](https://doi.org/10.1016/j.tranpol.2020.07.020)
-- Accessed: December 8, 2026.
-- Type: Peer-reviewed research article.
-- Candidate: Finding available parking.
+## S1 — An Assessment of the U.S. Recycling System: Financial Estimates to Modernize Material Recovery Infrastructure
+
+- Author or organization: U.S. Environmental Protection Agency (EPA)
+- Publication date: August 2024
+- URL or DOI: [Open EPA Report](https://www.epa.gov/system/files/documents/2024-12/financial_assessment_of_us_recycling_system_infrastructure.pdf)
+- Date accessed: December 10, 2026
+- Source type: Government report
+- Problem(s) investigated: Problems and gaps in the U.S. recycling system, including recycling infrastructure and material recovery facilities.
 
 ### Relevant findings
-
-The study examined how drivers search for parking and how parking information affects their behavior. It collected information from 138 drivers in Brisbane, Australia. The study reported that 35% of participants spent more than five minutes searching for parking, while 25% did not cruise for parking.
+The EPA report explains that the United States needs improvements to its recycling infrastructure. It identifies gaps in collection and processing systems and estimates the investment needed to improve recycling services. The report shows that material recovery facilities are an important part of improving the amount of recyclable material that can be processed.
 
 ### Credibility and limitations
-
-This is a published research article written by researchers. It provides evidence based on information collected from drivers. However, the study focuses on a specific group of drivers in Brisbane, so the results may not represent every parking garage or location.
+The EPA is a federal government agency that researches environmental issues and publishes official reports. The report uses national information and financial estimates. However, it focuses on the overall recycling system and infrastructure rather than testing the accuracy of one specific sorting method.
 
 ### Connection to other evidence
-
-This source supports S2 because both discuss parking searches and their effects.
+This source supports S2 because both explain problems that can happen when recyclable materials enter processing facilities. S2 provides more specific evidence about contamination in sorted materials.
 
 ### Effect on my thinking
+This source helped me understand that material sorting is part of a larger recycling problem. It also showed me that improving sorting facilities could help improve the recycling process.
 
-This source helped me understand that parking searches can take time and affect drivers. It gave me evidence to compare parking assistance with my other capstone ideas.
+---
 
 <a id="s2"></a>
-## S2 — Parking Cruising and Its Impacts
 
-- Author/organization: Federal Highway Administration.
-- Publication date: March 2023.
-- URL: [Open government report](https://ops.fhwa.dot.gov/publications/fhwahop23004/index.htm)
-- Accessed: December 8, 2026.
-- Type: Government transportation report.
-- Candidate: Finding available parking.
+## S2 — Recovering Value from Single Stream Material Recovery Facilities: An Outbound Contamination Analysis in Florida
+
+- Author or organization: H. Damgacioglu, M. Hornilla, O. Bafail, and N. Celik
+- Publication date: February 1, 2020
+- URL or DOI: [Open Research Article](https://doi.org/10.1016/j.wasman.2019.11.020)
+- Date accessed: December 10, 2026
+- Source type: Peer-reviewed research article
+- Problem(s) investigated: Contamination and sorting problems at recycling facilities that process mixed recyclable materials.
 
 ### Relevant findings
-
-The report discusses parking cruising, which happens when drivers travel around looking for available parking. It explains that parking searches can contribute to additional vehicle travel and traffic in areas where parking is difficult to find.
+The researchers studied recycling facilities in Florida and examined contamination in materials after sorting. They found that mixed paper, glass, and plastics had sorting rates below industry standards. They also found that only 31.4% of the cardboard samples and none of the newspaper samples met the accepted contamination standards used by paper mills.
 
 ### Credibility and limitations
-
-The Federal Highway Administration is a government transportation agency. Its reports are useful for understanding transportation issues. However, this report does not prove that every parking garage has the same problems.
+This is a peer-reviewed research article published in the journal Waste Management. The researchers used information from operating recycling facilities and examined material samples. However, the study focused on facilities in Florida, so the results may not represent every recycling facility.
 
 ### Connection to other evidence
-
-This source supports S1 by explaining the possible effects of searching for parking.
+This source supports S1 because both show that recycling facilities face problems that affect the quality of recovered materials. It also connects to S3 because both investigate how well sorting processes separate materials.
 
 ### Effect on my thinking
+This source gave me evidence that sorting mixed materials does not always produce clean or correctly separated results. It helped me understand why sorting accuracy and material contamination are important problems to investigate.
 
-This source helped me understand that parking problems can affect more than just the amount of time a driver spends looking for a space.
+---
 
 <a id="s3"></a>
-## S3 — A Survey of Parking Guidance Systems
 
-- Author/organization: Vijay Paidi, Hasan Fleyeh, Johan Håkansson, and Roger G. Nyberg.
-- Publication date: 2018.
-- URL: [Open research article](https://doi.org/10.1049/iet-its.2017.0406)
-- Accessed: December 8, 2026.
-- Type: Technical research article.
-- Candidate: Finding available parking.
+## S3 — A Method for Assessing the Performance of Sorting Unit Operations in a Material Recovery Facility Based on Waste Characterizations
+
+- Author or organization: F. Tanguay-Rioux, A. Provost-Savard, L. Spreutels, M. Héroux, and R. Legros
+- Publication date: 2022
+- URL or DOI: [Open Research Article](https://doi.org/10.1002/cjce.24466)
+- Date accessed: December 10, 2026
+- Source type: Peer-reviewed technical research article
+- Problem(s) investigated: Measuring how accurately mechanical sorting equipment separates different materials at recycling facilities.
 
 ### Relevant findings
-
-This article reviews parking guidance systems and how they can help drivers find parking spaces. It discusses different ways parking information can be collected and shared with drivers.
+The researchers developed a method to measure the separation efficiency of sorting equipment. They applied it to an actual recycling facility in Quebec, Canada. Their research examined how different sorting operations affected the recovery and purity of materials. The study also identified areas where sorting processes could be improved.
 
 ### Credibility and limitations
-
-The article was published in a technical research journal. It is useful for understanding parking technology and previous research. However, a review of existing systems does not prove that one system will work in every parking environment.
+This article was published in the Canadian Journal of Chemical Engineering and includes a method tested using information from an actual sorting facility. It provides technical evidence about sorting performance. However, the research focuses on one facility, so its results may not apply to every sorting system.
 
 ### Connection to other evidence
-
-This source adds information about existing parking approaches to the evidence in S1 and S2.
+This source connects to S2 because both examine sorting performance and the quality of materials after processing. S2 focuses on contamination, while S3 explains how sorting efficiency can be measured.
 
 ### Effect on my thinking
+This source helped me understand that sorting performance can be measured instead of only judged by appearance. It also showed me that accuracy and the purity of separated materials are useful ways to evaluate sorting.
 
-This source helped me understand that parking guidance systems already exist. It reminded me that I should investigate existing approaches before recommending a capstone problem.
+---
 
 <a id="s4"></a>
-## S4 — 2021 AAHA Nutrition and Weight Management Guidelines
 
-- Author/organization: American Animal Hospital Association.
-- Publication date: June 21, 2021.
-- URL: [Open veterinary guidelines](https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/)
-- Accessed: December 8, 2026.
-- Type: Veterinary professional guidelines.
-- Candidate: Maintaining consistent pet feeding.
+## S4 — Recent Developments in Technology for Sorting Plastic for Recycling: The Emergence of Artificial Intelligence and the Rise of the Robots
+
+- Author or organization: Cesar Lubongo, Mohammed A. A. Bin Daej, and Paschalis Alexandridis
+- Publication date: July 15, 2024
+- URL or DOI: [Open Research Article](https://doi.org/10.3390/recycling9040059)
+- Date accessed: December 10, 2026
+- Source type: Peer-reviewed research review
+- Problem(s) investigated: Challenges in identifying and sorting different types of plastic for recycling.
 
 ### Relevant findings
-
-The guidelines discuss the importance of nutrition and managing a pet's feeding needs. They explain that feeding plans should consider the individual animal and its health needs.
+The article reviews technologies used to identify and sort plastics, including optical sorting, artificial intelligence, and robotic systems. It explains that plastics need to be separated by type, color, and size. It also identifies materials that remain difficult to sort, including plastic films, dark plastics, and plastics made from multiple types of polymers.
 
 ### Credibility and limitations
-
-AAHA is a veterinary professional organization. Its guidelines are useful because they are written for veterinary care. However, the guidelines do not prove that every pet owner has difficulty feeding their pet on a schedule.
+The article was written by researchers from the University at Buffalo and published in the journal Recycling. It reviews research and publicly available information about sorting technologies. However, it is a review of existing research rather than a new experiment testing one sorting system.
 
 ### Connection to other evidence
-
-This source provides veterinary context for the pet feeding research in S5.
+This source connects to S3 because both discuss sorting performance and ways to improve it. It also connects to S6 because both examine the effectiveness of plastic-sorting methods.
 
 ### Effect on my thinking
+This source helped me understand that even advanced sorting technology has limitations. It showed me that different materials can create challenges when a sorting system tries to identify them correctly.
 
-This source helped me understand that a pet feeding project would need to consider animal health and safety, not just convenience.
+---
 
 <a id="s5"></a>
-## S5 — Automatic Pet Feeder Research
 
-- Author/organization: Angela Witzel-Rollins, Maryanne Murphy, Cary M. Springer, Tamberlyn D. Moyers, and Julia D. Albright.
-- Publication date: 2022.
-- URL: [Open research record](https://pubmed.ncbi.nlm.nih.gov/35762268/)
-- Accessed: December 8, 2026.
-- Type: Published veterinary research.
-- Candidate: Maintaining consistent pet feeding.
+## S5 — Central Sorting and Recovery of MSW Recyclable Materials: A Review of Technological State-of-the-Art, Cases, Practice and Implications for Materials Recycling
+
+- Author or organization: Ciprian Cimpan, Anja Maul, Michael Jansen, Thomas Pretz, and Henrik Wenzel
+- Publication date: June 1, 2015
+- URL or DOI: [Open Research Article](https://doi.org/10.1016/j.jenvman.2015.03.025)
+- Date accessed: December 10, 2026
+- Source type: Peer-reviewed research review
+- Problem(s) investigated: Methods used to sort mixed recyclable materials and the challenges of recovering usable materials from waste.
 
 ### Relevant findings
-
-This research provides information about automatic pet feeders and feeding-related considerations. It helped me understand that automatic feeding systems are an existing approach to managing pet feeding routines.
+The researchers reviewed different recycling technologies, case studies, and sorting practices. The article explains that recycling facilities use different levels of automation and process control. It also explains that the quality of recovered materials depends on the technology used and how the facility operates.
 
 ### Credibility and limitations
-
-This is a published veterinary research article. It is useful because it examines pet feeding in a research setting. However, its findings should not be treated as proof that every automatic feeder is reliable or appropriate for every pet.
+This article was published in the Journal of Environmental Management and reviews scientific research and real-world examples. It provides background about different sorting methods. However, it was published in 2015, so some of the technology discussed may have changed since then.
 
 ### Connection to other evidence
-
-This source adds research information to the veterinary guidance in S4.
+This source connects to S4 because both discuss sorting technology and automation. It also supports S2 by explaining how sorting methods and facility operations can affect the quality of recovered materials.
 
 ### Effect on my thinking
+This source helped me understand that there are different ways to sort mixed materials. It also showed me that equipment alone does not determine sorting quality because facility operations matter too.
 
-This source helped me recognize that automatic pet feeders already exist. It also showed me that a capstone about pet feeding would need a clearly defined problem that existing products do not fully address.
+---
 
 <a id="s6"></a>
-## S6 — Automated Sorting Systems
 
-- Author/organization: Nils Boysen, Dirk Briskorn, Stefan Fedtke, and Marcel Schmickerath.
-- Publication date: August 1, 2019.
-- URL: [Open research article](https://doi.org/10.1016/j.ejor.2018.08.014)
-- Accessed: December 8, 2026.
-- Type: Peer-reviewed research article.
-- Candidate: Sorting mixed objects or materials.
+## S6 — Assessing the Sorting Efficiency of Plastic Packaging Waste in an Italian Material Recovery Facility: Current and Upgraded Configuration
+
+- Author or organization: Giovanni Gadaleta, Sabino De Gisi, Francesco Todaro, Giuseppe D’Alessandro, Silvio Binetti, and Michele Notarnicola
+- Publication date: February 12, 2023
+- URL or DOI: [Open Research Article](https://doi.org/10.3390/recycling8010025)
+- Date accessed: December 10, 2026
+- Source type: Peer-reviewed research article
+- Problem(s) investigated: How effectively plastic packaging waste is separated at a material recovery facility.
 
 ### Relevant findings
-
-This research reviews sorting systems and the planning challenges involved in sorting and distributing items. It explains that sorting systems must handle different types of items and meet process requirements.
+This study examines the sorting efficiency of plastic packaging waste at an Italian material recovery facility. It compares the facility's current sorting setup with an upgraded configuration. The research is useful for understanding how changes to a sorting process can affect the separation of recyclable materials.
 
 ### Credibility and limitations
-
-This is a peer-reviewed research article written by researchers. It provides technical information about sorting systems. However, the systems discussed may be larger or more complex than a small school or workshop setting.
+The article was published in the peer-reviewed journal Recycling by researchers from Politecnico di Bari and a municipal services organization. It focuses on a specific recycling facility, so the findings may not apply to every facility or type of material.
 
 ### Connection to other evidence
-
-This source supports the need to compare different sorting approaches. It also connects to the robotic sorting research in S7 and S8.
+This source supports S3 because both examine the performance of sorting operations. It also connects to S4 because both investigate ways to improve the sorting of plastic materials.
 
 ### Effect on my thinking
+This source helped me understand that sorting systems can be evaluated by comparing their performance. It also showed me that improvements should be measured to determine whether they actually make sorting more effective.
 
-This source helped me understand that sorting systems can be evaluated based on how accurately and consistently they handle items.
+---
 
 <a id="s7"></a>
-## S7 — Artificial Intelligence Applications in Waste Management
 
-- Author/organization: Juan Carlos Arbeláez-Estrada, Paola Vallejo, Jose Aguilar, Marta Silvia Tabares-Betancur, David Ríos-Zapata, Santiago Ruiz-Arenas, and Elizabeth Rendón-Vélez.
-- Publication date: November 2, 2023.
-- URL: [Open research article](https://doi.org/10.3390/recycling8060086)
-- Accessed: December 8, 2026.
-- Type: Peer-reviewed review article.
-- Candidate: Sorting mixed objects or materials.
+## S7 — Material Recovery Facilities (MRFs) in the United States: Operations, Revenue, and the Impact of Scale
 
-### Relevant findings
-
-The article reviews how artificial intelligence can be used in waste management. It discusses technology that can help identify and classify waste materials.
-
-### Credibility and limitations
-
-This article was published in a research journal and reviews previous studies. It is useful for understanding current research. However, the article does not prove that an automated approach will be accurate in every environment or with every type of material.
-
-### Connection to other evidence
-
-This source adds information about automated identification to the sorting-system research in S6 and S8.
-
-### Effect on my thinking
-
-This source helped me understand how sorting accuracy could be an important way to evaluate a sorting process.
-
-<a id="s8"></a>
-## S8 — Robotic Sorting and Artificial Intelligence in Material Recovery Facilities
-
-- Author/organization: Haldankar and Schumacher.
-- Publication date: October 30, 2026.
-- URL: [Open research article](https://doi.org/10.1016/j.wasman.2026.115830)
-- Accessed: December 8, 2026.
-- Type: Published research review with expert perspectives.
-- Candidate: Sorting mixed objects or materials.
+- Author or organization: Sabrina L. Bradshaw, Horacio A. Aguirre-Villegas, Suzanne E. Boxman, and Craig H. Benson
+- Publication date: February 1, 2025
+- URL or DOI: [Open Research Article](https://doi.org/10.1016/j.wasman.2024.12.008)
+- Date accessed: December 10, 2026
+- Source type: Peer-reviewed research article
+- Problem(s) investigated: How the size and operation of recycling facilities affect sorting technology, energy use, and financial performance.
 
 ### Relevant findings
-
-This review discusses robotic sorting and artificial intelligence in material recovery facilities. It considers published research and expert perspectives about the use of these systems.
-
-The article discusses challenges such as practical deployment, economic viability, data availability, and the speed and reliability of sorting systems.
+The researchers examined material recovery facilities in the United States and how facility size affects their operations. The study found that larger facilities tend to use more advanced sorting technology and have different energy and financial outcomes than smaller facilities. This shows that the resources available to a facility can affect how materials are processed.
 
 ### Credibility and limitations
-
-This source reviews published research and includes expert perspectives. It is useful because it considers both research and practical challenges. However, large material recovery facilities are different from smaller settings such as classrooms or workshops.
-
-### Connection to other evidence
-
-This source supports S6 and S7 by discussing the challenges and possible uses of automated sorting.
-
-### Effect on my thinking
-
-This source helped me understand that automated sorting has potential but still faces practical limitations. It also showed me why I should not assume that an automated system is always the best approach.
-
-<a id="s9"></a>
-## S9 — Lean Thinking and Methods: 5S
-
-- Author/organization: United States Environmental Protection Agency.
-- Publication date: Not specified.
-- URL: [Open EPA resource](https://www.epa.gov/sustainability/lean-thinking-and-methods-5s)
-- Accessed: December 8, 2026.
-- Type: Government resource and process-improvement guide.
-- Candidate: Sorting and organizing materials.
-
-### Relevant findings
-
-The EPA explains the 5S method, which is used to organize work areas. The method focuses on sorting, setting items in order, cleaning, standardizing, and maintaining the organization of a workspace.
-
-### Credibility and limitations
-
-The EPA is a government agency. This resource provides information about workplace organization. However, it is a general guide and does not prove that the 5S method will solve every material-sorting problem.
+This article was published in the journal Waste Management and was written by researchers studying recycling facility operations. It provides information about real recycling facilities. However, it focuses on facility operations and scale rather than testing the accuracy of a particular sorting machine.
 
 ### Connection to other evidence
-
-This source provides an example of a non-automated approach that can be compared with the sorting systems discussed in S6, S7, and S8.
-
-### Effect on my thinking
-
-This source helped me recognize that some organization problems can be addressed through improved procedures instead of new machines.
-
-<a id="s10"></a>
-## S10 — Automated Sorting Technologies in Waste Management
-
-- Author/organization: Gundupalli, Hait, and Thakur.
-- Publication date: 2017.
-- URL: [Open research article](https://doi.org/10.1016/j.wasman.2016.09.015)
-- Accessed: December 8, 2026.
-- Type: Peer-reviewed technical review article.
-- Candidate: Sorting mixed objects or materials.
-
-### Relevant findings
-
-This article reviews sorting technologies used in waste management. It discusses different methods for separating materials and the role of automated systems in sorting processes.
-
-### Credibility and limitations
-
-This is a published technical review article. It is useful because it compares sorting methods and discusses previous research. However, it focuses on waste management and does not establish which approach would be best for a smaller project setting.
-
-### Connection to other evidence
-
-This source supports the sorting research in S6, S7, and S8 by providing additional information about sorting technologies.
+This source connects to S1 because both discuss the infrastructure and resources needed to improve recycling. It also supports S5 because both explain how facility operations and technology affect material recovery.
 
 ### Effect on my thinking
+This source helped me understand that sorting problems are not only about identifying materials. The size, equipment, and resources of a facility can also affect how well materials are processed.
 
-This source helped me understand the range of existing sorting approaches and why I need to define the setting and materials before deciding what should be investigated.
+---
 
-## Overall Evidence Assessment
+## Overall Research Reflection
 
-The sources provide background information about parking, pet feeding, and material sorting. The strongest connection to my recommended problem comes from S6, S7, S8, S9, and S10.
+The sources show that sorting mixed recyclable materials can be difficult because different materials may be contaminated, incorrectly separated, or difficult for equipment to identify. They also show that manual, mechanical, and automated sorting methods each have strengths and limitations.
 
-These sources show that different sorting approaches already exist and that each has strengths and limitations. However, most of the sorting research focuses on industrial facilities. It does not prove that a sorting problem exists in our classroom or workshop.
-
-The next step is to identify a specific setting and gather approved evidence about its current sorting process. I should not claim that a local problem has been confirmed until I have evidence from that setting.
+The research suggests that sorting accuracy, material purity, and consistency are important factors to investigate. These findings support further investigation into how mixed materials can be sorted more accurately and consistently.
